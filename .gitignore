@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+data/raw/*.csv
+!data/raw/state_traffic_insurance_template.csv
+data/processed/*.csv
+outputs/figures/*.png
+outputs/analysis_summary.txt
+
+
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Raw datasets
+data/raw/
+
+# Temporary files
+*.log
+
