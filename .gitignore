@@ -34,3 +34,7 @@ data/raw/
 # Temporary files
 *.log
 
+
+# Allow processed datasets
+!data/processed/
+!data/processed/*.csv
